@@ -28,3 +28,5 @@ class UpdateAddress(BaseModel):
 
 class DeleteAddress(BaseModel):
     id: int
+
+
